@@ -1,0 +1,9 @@
+### Создать короткую ссылку
+POST http://localhost:8080/api/links
+Content-Type: application/json
+
+{
+  "originalUrl": "https://www.baeldung.com/java-9-http-client",
+  "maxClicks": 2,
+  "ttlMinutes": 60
+}
